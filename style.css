@@ -1,0 +1,20 @@
+html, body { margin: 0; height: 100%; overflow: hidden; background: #0b2233; }
+body { font-family: 'Nunito', sans-serif; }
+#map { position: fixed; inset: 0; touch-action: none; }
+.hud { position: fixed; left: 0; right: 0; pointer-events: none; }
+.hud button { pointer-events: auto; }
+h1, h2 { font-family: 'Cinzel', serif; font-weight: 900; color: #ffd978; text-shadow: 0 3px 12px #000; }
+h1 { font-size: clamp(3rem, 14vw, 6rem); }
+h2 { font-size: 2.5rem; letter-spacing: .3em; }
+.btn { font-family: 'Cinzel', serif; font-weight: 700; }
+#info { background: rgba(8, 25, 40, .8); max-width: 26rem; margin-inline: auto; }
+#menu { position: fixed; inset: 0; z-index: 10; display: flex; flex-direction: column;
+  align-items: center; justify-content: center; text-align: center; padding: 1rem;
+  background: rgba(5, 18, 30, .75); }
+#menu[hidden] { display: none; }
+[hidden] { display: none !important; }
+.hud .row { max-width: 26rem; margin-inline: auto; }
+#status, .controls { max-width: 26rem; margin-inline: auto; }
+.stat { background: rgba(8, 25, 40, .85); border-radius: .5rem; font-size: 1.25rem; font-weight: 700; line-height: 1.2; padding: .25rem; }
+.stat i { color: #ffd978; }
+.stat small { display: block; font-size: .7rem; font-weight: 400; }
